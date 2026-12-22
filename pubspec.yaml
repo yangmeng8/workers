@@ -35,8 +35,10 @@ dependencies:
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.8
 
-  # 跨平台 WebView（macOS 用 WKWebView，Windows 用 WebView2）
-  flutter_inappwebview: ^6.1.0
+  # 跨平台 WebView（macOS 用 WKWebView；Windows 由 webview_win_floating 提供 WebView2 实现，
+  # 它的原生渲染不依赖 Windows.Graphics.Capture，兼容 GT 520 等老旧显卡）
+  webview_flutter: ^4.13.0
+  webview_win_floating: ^3.0.4
 
 dev_dependencies:
   flutter_test:
